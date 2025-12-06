@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Sample Page 2</title>
+</head>
+<body>
+  <h1>My First Simple Page</h1>
+  <p>This is a paragraph on my first simple HTML page.</p>
+  <p>HTML stands for HyperText Markup Language — it's how we structure webpages.</p>
+
+  <h2>What I can do next:</h2>
+  <ul>
+    <li>Add more paragraphs</li>
+    <li>Add images</li>
+    <li>Add links to other pages</li>
+  </ul>
+
+  <hr>
+
+  <p>Good luck building your webpage! 😊</p>
+</body>
+</html>
